@@ -1,0 +1,138 @@
+{
+  "variante": "tonglen-completa-campana",
+  "modo": "campana",
+  "audio": "tonglen-completa-campana.mp3",
+  "duracion_total_s": 1578,
+  "segmentos": [
+    {
+      "id": "apertura",
+      "ref": "apertura_completa_t",
+      "grupo": "preparacion",
+      "numero": null,
+      "titulo": "Refugio, bodhichitta e inconmensurables",
+      "verso": "Tomo refugio en el Buddha, el Dharma y la Asamblea Suprema hasta alcanzar la perfección. Lograré la Iluminación para el beneficio de todos los seres con el mérito de las acciones generosas y las demás virtudes.",
+      "inicio_s": 0.0,
+      "fin_s": 166.0
+    },
+    {
+      "id": "t_cielo",
+      "ref": "t_cielo",
+      "grupo": "base",
+      "numero": null,
+      "titulo": "Mente abierta",
+      "verso": null,
+      "inicio_s": 166.0,
+      "fin_s": 226.0
+    },
+    {
+      "id": "t_corazon",
+      "ref": "t_corazon",
+      "grupo": "base",
+      "numero": null,
+      "titulo": "Chenrezig en el corazón",
+      "verso": null,
+      "inicio_s": 226.0,
+      "fin_s": 286.0
+    },
+    {
+      "id": "t_textura",
+      "ref": "t_textura",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Textura",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 286.0,
+      "fin_s": 416.0
+    },
+    {
+      "id": "t_unomismo",
+      "ref": "t_unomismo",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Contigo",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 416.0,
+      "fin_s": 596.0
+    },
+    {
+      "id": "t_querido",
+      "ref": "t_querido",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Un ser querido",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 596.0,
+      "fin_s": 776.0
+    },
+    {
+      "id": "t_neutro",
+      "ref": "t_neutro",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Alguien que apenas conoces",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 776.0,
+      "fin_s": 896.0
+    },
+    {
+      "id": "t_dificil",
+      "ref": "t_dificil",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Alguien que te cuesta",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 896.0,
+      "fin_s": 1076.0
+    },
+    {
+      "id": "t_todos",
+      "ref": "t_todos",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Todos los seres",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 1076.0,
+      "fin_s": 1256.0
+    },
+    {
+      "id": "t_disolucion",
+      "ref": "t_disolucion",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Disolución",
+      "verso": null,
+      "inicio_s": 1256.0,
+      "fin_s": 1316.0
+    },
+    {
+      "id": "reposo",
+      "ref": "reposo",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Reposo sin forma",
+      "verso": "Sin hacer nada, y despierto.",
+      "inicio_s": 1316.0,
+      "fin_s": 1376.0
+    },
+    {
+      "id": "transicion",
+      "ref": "transicion",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Tres respiraciones",
+      "verso": "Cuerpo, lugar, movimiento.",
+      "inicio_s": 1376.0,
+      "fin_s": 1448.0
+    },
+    {
+      "id": "dedicacion",
+      "ref": "dedicacion",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Dedicación de méritos",
+      "verso": "A través de esta virtud, alcanzaré el estado del Omnisciente.",
+      "inicio_s": 1448.0,
+      "fin_s": 1578.0
+    }
+  ]
+}
