@@ -1,0 +1,108 @@
+{
+  "variante": "tonglen-corta-guiada",
+  "modo": "guiado",
+  "audio": "tonglen-corta-guiada.mp3",
+  "duracion_total_s": 1016,
+  "segmentos": [
+    {
+      "id": "apertura",
+      "ref": "apertura_corta_t",
+      "grupo": "preparacion",
+      "numero": null,
+      "titulo": "Refugio, bodhichitta e inconmensurables",
+      "verso": "Tomo refugio en el Buddha, el Dharma y la Asamblea Suprema hasta alcanzar la perfección. Lograré la Iluminación para el beneficio de todos los seres con el mérito de las acciones generosas y las demás virtudes.",
+      "inicio_s": 0.0,
+      "fin_s": 154.0
+    },
+    {
+      "id": "tc_apertura",
+      "ref": "tc_apertura",
+      "grupo": "base",
+      "numero": null,
+      "titulo": "Mente abierta y corazón",
+      "verso": null,
+      "inicio_s": 154.0,
+      "fin_s": 214.0
+    },
+    {
+      "id": "t_textura",
+      "ref": "t_textura",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Textura",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 214.0,
+      "fin_s": 304.0
+    },
+    {
+      "id": "t_unomismo",
+      "ref": "t_unomismo",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Contigo",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 304.0,
+      "fin_s": 424.0
+    },
+    {
+      "id": "tc_persona",
+      "ref": "tc_persona",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Una persona que hoy sufre",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 424.0,
+      "fin_s": 574.0
+    },
+    {
+      "id": "t_todos",
+      "ref": "t_todos",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Todos los seres",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 574.0,
+      "fin_s": 694.0
+    },
+    {
+      "id": "tc_cierre",
+      "ref": "tc_cierre",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Disolución",
+      "verso": null,
+      "inicio_s": 694.0,
+      "fin_s": 754.0
+    },
+    {
+      "id": "reposo",
+      "ref": "reposo",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Reposo sin forma",
+      "verso": "Sin hacer nada, y despierto.",
+      "inicio_s": 754.0,
+      "fin_s": 814.0
+    },
+    {
+      "id": "transicion",
+      "ref": "transicion",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Tres respiraciones",
+      "verso": "Cuerpo, lugar, movimiento.",
+      "inicio_s": 814.0,
+      "fin_s": 886.0
+    },
+    {
+      "id": "dedicacion",
+      "ref": "dedicacion",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Dedicación de méritos",
+      "verso": "A través de esta virtud, alcanzaré el estado del Omnisciente.",
+      "inicio_s": 886.0,
+      "fin_s": 1016.0
+    }
+  ]
+}

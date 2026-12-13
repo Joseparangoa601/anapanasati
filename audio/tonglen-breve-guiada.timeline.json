@@ -1,0 +1,28 @@
+{
+  "variante": "tonglen-breve-guiada",
+  "modo": "guiado",
+  "audio": "tonglen-breve-guiada.mp3",
+  "duracion_total_s": 180,
+  "segmentos": [
+    {
+      "id": "tb_practica",
+      "ref": "tb_practica",
+      "grupo": "tomar_dar",
+      "numero": null,
+      "titulo": "Tomar y dar con quienes te rodean",
+      "verso": "Inspiro humo · Espiro luz",
+      "inicio_s": 0.0,
+      "fin_s": 150.0
+    },
+    {
+      "id": "tb_dedicacion",
+      "ref": "tb_dedicacion",
+      "grupo": "cierre",
+      "numero": null,
+      "titulo": "Dedicación",
+      "verso": "Que todo lo bueno de este momento sea de ellos.",
+      "inicio_s": 150.0,
+      "fin_s": 180.0
+    }
+  ]
+}
